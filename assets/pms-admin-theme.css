@@ -58,3 +58,8 @@ body.pms-ui .wrap .pms-ledger-resume-button:is(:hover,:focus){border-color:#105c
 @media(max-width:782px){body.pms-ui{--pms-space:20px}body.pms-ui :is(.wrap,.pms-section-navigation) :is(.button,.page-title-action){min-height:44px;padding:8px 14px}body.pms-ui .wrap :is(.pmcb-admin__hero,.pmspf-admin__hero,.pms-ledger-hero){padding:20px}body.pms-ui .pms-section-navigation{margin-right:10px}}
 @media(max-width:782px){body.pms-ui .wrap .form-table th{padding:20px 0 12px}body.pms-ui .wrap .form-table td{padding:0 0 24px}body.pms-ui .wrap .form-table :is(input[type=text],input[type=url],input[type=email],input[type=password],select,textarea){width:100%;min-width:0}}
 @media(max-width:782px){body.pms-ui .wrap .pms-agency-issue{grid-template-columns:1fr}body.pms-ui .wrap .pms-gmail-step-heading{align-items:flex-start;flex-wrap:wrap}body.pms-ui .wrap .pms-ledger-pro-admin>form{padding:20px}}
+body.pms-ui *{scrollbar-width:thin;scrollbar-color:#c9b3dc transparent}
+body.pms-ui ::-webkit-scrollbar{width:8px;height:8px}
+body.pms-ui ::-webkit-scrollbar-track,body.pms-ui ::-webkit-scrollbar-corner{background:transparent}
+body.pms-ui ::-webkit-scrollbar-thumb{background:#c9b3dc;border:2px solid transparent;border-radius:8px;background-clip:padding-box}
+body.pms-ui ::-webkit-scrollbar-thumb:hover{background-color:var(--pms-brand)}

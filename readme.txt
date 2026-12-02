@@ -4,7 +4,7 @@ Tags: cookies, consent, privacy, gpc, consent mode
 Requires at least: 6.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 1.0.114
+Stable tag: 1.0.115
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -148,6 +148,9 @@ Developers can choose the language with the `pmcb_visitor_language` filter (retu
 3. Banner settings, including the preferences button layer (z-index).
 
 == Changelog ==
+
+= 1.0.115 =
+* Maintenance release.
 
 = 1.0.114 =
 * Maintenance release.

@@ -2,7 +2,7 @@
 /**
  * Plugin Name: PMS Cookie Banner Lite
  * Description: Cookie choices, site scanning and managed script blocking. Consent records stay in WordPress; cookie classification is optional.
- * Version: 1.0.114
+ * Version: 1.0.115
  * Requires at least: 6.9
  * Requires PHP: 7.4
  * Author: PMS
@@ -29,7 +29,7 @@ if (!function_exists('wp_start_template_enhancement_output_buffer')) {
 
 require_once __DIR__ . '/includes/pms-admin-theme.php';
 
-const VERSION = '1.0.114';
+const VERSION = '1.0.115';
 const DISTRIBUTION_CHANNEL = 'wordpressorg';
 const OPTION = 'pmcb_settings';
 const DB_VERSION = '2';

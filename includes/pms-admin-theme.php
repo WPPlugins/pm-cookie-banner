@@ -31,7 +31,7 @@ if (!defined('ABSPATH')) exit;
     };
     add_action('admin_enqueue_scripts', static function () use ($file, $handle, $isPmsScreen) {
         if (!$isPmsScreen() || wp_style_is($handle, 'enqueued')) return;
-        wp_enqueue_style($handle, plugins_url('assets/pms-admin-theme.css', dirname(dirname($file)) . '/index.php'), array(), '2026.10.11.1');
+        wp_enqueue_style($handle, plugins_url('assets/pms-admin-theme.css', dirname(dirname($file)) . '/index.php'), array(), '2026.12.02.1');
     }, 100);
     add_filter('admin_body_class', static function ($classes) use ($isPmsScreen) {
         if (!$isPmsScreen() || in_array('pms-ui', preg_split('/\s+/', trim($classes)), true)) return $classes;
